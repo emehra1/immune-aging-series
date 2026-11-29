@@ -1,54 +1,67 @@
 # Immune Aging Series 2027
 
-Site for the Immune Aging Series, evening dinner symposia on immune aging in
-Cambridge, Massachusetts, April 2027.
+Two static pages for evening dinner symposia on immune aging, inflammation and immune restoration. No build step or dependencies.
 
-| | |
-|---|---|
-| **Night I** | Inflammaging: Thu 1 April 2027 |
-| **Night II** | Rejuvenating the Immune System: Thu 15 April 2027 |
-| **Night III** | Tool Building: date TBD *(contingent on funding)* |
+## Proposed dates and confirmed arrangements
 
-About 100 guests per night. Talks recorded and published; dinner under the Chatham House rule.
-A project of the [Harvard College Aging Initiative](https://aging-initiative.org/).
+| Evening | Theme | Proposed date |
+|---|---|---|
+| Night I | Inflammaging | Thursday, April 1, 2027 |
+| Night II | Rejuvenating the Immune System | Thursday, April 8, 2027 |
+| Night III | Tool Building | Thursday, April 15, 2027; contingent on funding |
+
+All dates may change. The venue is not confirmed. The site uses "Boston area" until the venue is fixed.
+
+Approximately 100 attendees per evening. Admission and dinner are free. The existing detailed evening schedule is retained. Talks are to be recorded and published; dinner discussions follow the Chatham House Rule, as directed by the organizers. These arrangements may be revised.
+
+Speakers have not yet been invited or confirmed; the site does not list prospective speakers. Confirmed sponsors are TIME Initiative and Aoki Foundation.
+
+The application will be hosted on Luma; its URL is not yet available. The site explains this and links to info@aging-initiative.org for attendance and partnership inquiries instead of providing an inactive application button.
 
 ## Files
 
-    index.html     landing page: the plate, the premise, the nights, the five questions, sources
-    why-now.html   long-form case with references: what ZEUS changed and why this convenes now
-    CNAME          custom domain: immuneagingseries.org
+- index.html: landing page, trial figure, program, discussion questions, schedule, attendance and partners.
+- why-now.html: scientific rationale and 16 numbered source entries.
+- CNAME: existing custom domain, preserved unchanged.
 
-Two static pages, no build step and no dependencies. Fonts come from Google Fonts;
-everything else, including the animated hero, is inline.
+Scientific content was reviewed on November 29, 2026 against primary trial publications, study registrations, congress results and current sponsor reports. Scientific publications and sponsor forecasts are distinguished in the copy.
+
+## Main content changes
+
+- Replaced pre-AHA ZEUS language and its outdated results citation with the November 7, 2026 NEJM publication.
+- Specified the studied population, primary endpoint result and serious-infection findings.
+- Added the null CLEAR colchicine trial alongside positive colchicine trials.
+- Clarified that the forest plot contains different populations and composite endpoints. CANTOS displays the 150 mg dose; CIRT displays its final expanded composite endpoint.
+- Updated the HERMES and ATHENA wording to match Novo Nordisk's November report, and identified readout dates as forecasts.
+- Updated pacibekitug and QUELL-CV using November 2026 company materials.
+- Restored the TET2 subgroup confidence interval and nonsignificant interaction test.
+- Distinguished functional restoration in mice from efficacy and safety in older humans.
+- Described thymectomy findings as observational and subject to residual confounding.
+- Distinguished risk prediction, target engagement and surrogate-endpoint validation.
+- Removed unsupported fixed trial-size claims, forced marker-versus-target choices and speculative explanations presented as conclusions.
+- Removed financing and valuation anecdotes that did not establish scientific validity.
+- Harmonized the three proposed dates across both pages and labeled the optional third evening.
+- Fixed inherited mobile table minimum-width and grid sizing issues on both pages.
+- Removed unsupported fixed sponsorship seat allocations; partnership details can be discussed with organizers.
+- Added functioning attendance and partnership contact links.
+
+The public-source version retrieved from emehra1/immune-aging-series was the starting point; inaccessible local uncommitted changes were not inspected.
+
+## Sponsor logos
+
+Official image files have not been supplied, so sponsor names remain as text. Replace each span in the marks section with an image using the official supplied asset and descriptive alt text. The sponsor-logo CSS class is included for this purpose. Keep an accessible text label and use official artwork.
 
 ## Visual system
 
-The engraved scientific plate: jet-black ground, warm bone ink, gold rules, and clay
-used exactly once, on ZEUS, the result whose confidence interval crossed the null.
-Libre Franklin throughout, using weight contrast rather than decorative italics, with
-IBM Plex Mono for labels, numerals and the plate numbers. The layout carries the
-character; the type stays quiet.
-
-## The hero
-
-The canvas is a clonal architecture diagram, not decoration. Each ring is a T-cell clone,
-radius by clonal frequency; most are hairline outlines, and the few filled in gold have
-expanded. Diversity collapsing into a handful of large clones is what immune aging looks
-like. Behind it, a flow field of hairline strokes drawn once and drifted.
-
-Everything on the page is a line or a letter: no gradients, no blur, no rounded corners,
-no shadows.
+The existing black, bone and gold visual system, responsive layouts, reduced-motion handling and inline canvas animation are preserved. The animated rings are a conceptual illustration inspired by clonal expansion. They are not experimental data or a quantitative model of immune aging.
 
 ## Local preview
 
-    python3 -m http.server 8000
+Run python3 -m http.server 8000 in this folder, then open http://localhost:8000.
 
-Then open http://localhost:8000.
+## Before publication
 
-## Deploying
+Replace the attendance contact link with the finalized Luma application URL when available. Update the venue and any changed dates or event arrangements. Recheck pending HERMES, ATHENA, ARTEMIS, pacibekitug, TECTONIC and QUELL-CV descriptions against their current primary sources before publication and before the April 2027 events. Keep the scientific review date accurate.
 
-Static hosting anywhere. For GitHub Pages: Settings → Pages → Deploy from branch → `main` / root.
-The site is served at https://immuneagingseries.org. GitHub created the `CNAME` file (the bare
-hostname, one line) when the domain was saved under Settings → Pages; keep it at the repo root.
-DNS is at Porkbun: four A records on the apex pointing to GitHub Pages (185.199.108.153,
-185.199.109.153, 185.199.110.153, 185.199.111.153) and a `www` CNAME to `emehra1.github.io`.
+Publishing is not part of this update. CNAME remains immuneagingseries.org. For an existing GitHub Pages deployment, replace index.html and why-now.html at the repository root, retaining CNAME.
+

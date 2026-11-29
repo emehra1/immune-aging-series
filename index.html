@@ -3,11 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Immune Aging Series</title>
-<meta name="description" content="Evening symposia in Cambridge, Massachusetts on how the immune system changes with age and what we can do about it. April 2027.">
-<meta property="og:title" content="Immune Aging Series">
-<meta property="og:description" content="Dinner symposia on immune aging. About 100 guests a night. Cambridge, Massachusetts, April 2027.">
+<title>Immune Aging Series 2027</title>
+<meta name="description" content="Dinner symposia on immune aging, inflammation and restoring immune function. Planned for April 1, 8 and 15, 2027, in the Boston area. Free admission.">
+<meta property="og:title" content="Immune Aging Series 2027">
+<meta property="og:description" content="Which immune changes can we safely target to preserve function? Dinner symposia for scientists, clinicians, biotech, pharma and investors. April 2027.">
 <meta property="og:type" content="website">
+<link rel="canonical" href="https://immuneagingseries.org/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@300;400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -16,9 +17,9 @@
    IMMUNE AGING SERIES 2027
    ------------------------------------------------------------------
    Visual system: the engraved scientific plate. Jet-black ground,
-   warm bone ink, gold rules, clay used exactly once — for the result
-   that crossed the null. Libre Franklin throughout — weight contrast
-   only, no decorative italics — with IBM Plex Mono for labels. No gradients, no blur, no rounded corners, no shadows:
+   warm bone ink, gold rules, clay used exactly once : for the result
+   that crossed the null. Libre Franklin throughout : weight contrast
+   only, no decorative italics : with IBM Plex Mono for labels. No gradients, no blur, no rounded corners, no shadows:
    every mark on this page is a line or a letter.
    ══════════════════════════════════════════════════════════════════ */
 :root{
@@ -57,7 +58,8 @@ a:focus-visible,button:focus-visible{outline:1px solid var(--gold);outline-offse
 
 .sheet{width:100%;max-width:var(--maxw);margin:0 auto;padding-inline:var(--pad)}
 .row{display:grid;grid-template-columns:var(--rail) minmax(0,1fr);gap:var(--gap);align-items:start}
-@media(max-width:880px){.row{grid-template-columns:1fr;gap:1.1rem}}
+.row > *{min-width:0}
+@media(max-width:880px){.row{grid-template-columns:minmax(0,1fr);gap:1.1rem}}
 .measure{max-width:60ch}
 
 /* ── labels, the mono voice ─────────────────────────────── */
@@ -192,7 +194,7 @@ table.matrix{width:100%;border-collapse:collapse;font-size:.855rem;min-width:760
 
 @media(max-width:700px){
   .tbl-scroll{overflow-x:visible;border:0}
-  .matrix{min-width:0;display:block;font-size:.9rem}
+  table.matrix{min-width:0;display:block;font-size:.9rem}
   .matrix thead{display:none}
   .matrix tbody,.matrix tr,.matrix th,.matrix td{display:block;width:auto}
   .matrix tbody tr{border:1px solid var(--rule);margin-bottom:-1px}
@@ -233,7 +235,7 @@ table.matrix{width:100%;border-collapse:collapse;font-size:.855rem;min-width:760
 .tier h3{margin:.55rem 0 .45rem}
 .tier p{font-size:.87rem;color:var(--bone-3);margin:0}
 
-/* ── reveal (enhancement only — page is complete without JS) ── */
+/* ── reveal (enhancement only : page is complete without JS) ── */
 html.rv-on .rv{opacity:0;transform:translateY(16px)}
 html.rv-on .rv.seen{opacity:1;transform:none;
   transition:opacity .8s cubic-bezier(.2,.75,.3,1),transform .8s cubic-bezier(.2,.75,.3,1)}
@@ -253,6 +255,8 @@ sup a{font-family:var(--label);font-size:.58em;padding:0 .14em;border:0;color:va
 .srcs{font-size:.8rem;line-height:1.6;color:var(--bone-3)}
 .srcs ol{margin:0 0 1rem;padding-left:1.4rem}
 .srcs li{margin-bottom:.6rem}
+.srcs a{overflow-wrap:anywhere}
+.sponsor-logo{display:block;max-width:220px;max-height:64px;width:auto;height:auto;object-fit:contain}
 </style>
 </head>
 <body>
@@ -268,19 +272,22 @@ sup a{font-family:var(--label);font-size:.58em;padding:0 .14em;border:0;color:va
 <header class="hero">
   <div class="sheet">
     <div class="row">
-      <p class="label gold rail-label">Cambridge<br>Massachusetts</p>
+      <p class="label gold rail-label">Boston area<br>Venue forthcoming</p>
       <div>
         <h1>Immune <i>Aging</i><br>Series</h1>
         <div class="strap">
           <span class="label">Thu 1 Apr</span>
           <span class="label">Thu 8 Apr</span>
+          <span class="label">Thu 15 Apr*</span>
           <span class="label">2027</span>
-          <span class="label">Third night TBD</span>
+          <span class="label">Dates provisional</span>
           <span class="label gold">About 100 seats</span>
         </div>
-        <p class="claim">Evening symposia on how the immune system changes with age, and <b>what we can do about it.</b></p>
+        <p class="claim">How can we preserve immune function with age, and <b>restore capacity when it declines?</b></p>
+        <p class="dim" style="max-width:54ch">Dinner symposia connecting immune mechanisms, therapeutic development and the evidence needed to establish benefit in humans.</p>
+        <p class="label" style="margin-bottom:1.5rem">April 2027 · Free admission · *Third night subject to funding</p>
         <div class="acts">
-          <a class="btn" href="#attend">Apply to attend</a>
+          <a class="btn" href="#attend">Attendance details</a>
           <a class="btn quiet" href="why-now.html">Read the case</a>
         </div>
       </div>
@@ -300,13 +307,14 @@ sup a{font-family:var(--label);font-size:.58em;padding:0 .14em;border:0;color:va
       <p class="label rail-label">§ 01<br>The premise</p>
       <div>
         <div class="measure rv">
-          <h2 class="sec-title">ZEUS hit its target<br>and missed its endpoint.</h2>
-          <p class="lead dim sec-intro">In July 2026, ziltivekimab lowered IL&#8209;6 and hsCRP in 6,376 patients as designed but did not reduce cardiovascular events.<sup><a href="#s1">1</a></sup> Novo Nordisk has since stopped its heart failure trial early, and the remaining trial, ARTEMIS, reports in the first half of 2027.<sup><a href="#s2">2</a></sup></p>
+          <h2 class="sec-title">From immune mechanisms<br>to clinical benefit.</h2>
+          <p class="lead dim sec-intro">Which immune changes drive age-related disease, and which can we safely change? CANTOS established that targeting IL-1β can reduce recurrent cardiovascular events in a selected population.<sup><a href="#s3">3</a></sup> The full ZEUS results, published on November 7, 2026, did not demonstrate a reduction in its primary cardiovascular endpoint despite substantial IL-6 and hsCRP lowering.<sup><a href="#s1">1</a></sup></p>
+          <p class="dim">These results make target choice, patient selection and functional outcomes central to the next generation of immune therapies. This series brings the people working on those questions into one room.</p>
         </div>
 
         <figure class="rv">
           <div class="fig-scroll">
-            <svg class="fig-wide" viewBox="0 0 760 236" role="img" aria-label="Forest plot of four anti-inflammatory cardiovascular outcome trials. LoDoCo2 hazard ratio 0.69, interval 0.57 to 0.83. CANTOS 0.85, 0.74 to 0.98. CIRT 0.96, 0.79 to 1.16. ZEUS 0.99, 0.88 to 1.11. CIRT and ZEUS cross the null value of one.">
+            <svg class="fig-wide" viewBox="0 0 760 236" role="img" aria-label="Selected cardiovascular trials, each using its own primary composite endpoint. Hazard ratios with 95 percent confidence intervals are shown; populations and endpoints differ. LoDoCo2 hazard ratio 0.69, interval 0.57 to 0.83. CANTOS, canakinumab 150 mg, 0.85, 0.74 to 0.98. CIRT, final expanded endpoint, 0.96, 0.79 to 1.16. ZEUS 0.99, 0.88 to 1.11. CIRT and ZEUS cross the null value of one.">
               <line x1="516.2" y1="26" x2="516.2" y2="196" stroke="#2E2C29" stroke-width="1"/>
               <text class="fp-tick" x="516.2" y="18" text-anchor="middle" fill="#928D84">NULL</text>
               <g>
@@ -320,7 +328,7 @@ sup a{font-family:var(--label);font-size:.58em;padding:0 .14em;border:0;color:va
               </g>
               <g>
                 <text class="fp-name" x="150" y="99" text-anchor="end" fill="#F2ECE0">CANTOS</text>
-                <text class="fp-sub" x="150" y="113" text-anchor="end" fill="#928D84">anti&#8211;IL-1&#946;</text>
+                <text class="fp-sub" x="150" y="113" text-anchor="end" fill="#928D84">canakinumab 150 mg</text>
                 <line x1="341.8" y1="95" x2="504.5" y2="95" stroke="#79B3AA" stroke-width="1"/>
                 <line x1="341.8" y1="89" x2="341.8" y2="101" stroke="#79B3AA" stroke-width="1"/>
                 <line x1="504.5" y1="89" x2="504.5" y2="101" stroke="#79B3AA" stroke-width="1"/>
@@ -351,7 +359,7 @@ sup a{font-family:var(--label);font-size:.58em;padding:0 .14em;border:0;color:va
               <text class="fp-tick" x="516.2" y="228" text-anchor="middle" fill="#928D84">1.0</text>
               <text class="fp-tick" x="621.7" y="228" text-anchor="middle" fill="#928D84">1.2</text>
             </svg>
-            <svg class="fig-narrow" viewBox="0 0 360 322" role="img" aria-label="Forest plot of four anti-inflammatory cardiovascular outcome trials. LoDoCo2 hazard ratio 0.69, interval 0.57 to 0.83. CANTOS 0.85, 0.74 to 0.98. CIRT 0.96, 0.79 to 1.16. ZEUS 0.99, 0.88 to 1.11. CIRT and ZEUS cross the null value of one.">
+            <svg class="fig-narrow" viewBox="0 0 360 322" role="img" aria-label="Selected cardiovascular trials, each using its own primary composite endpoint. Hazard ratios with 95 percent confidence intervals are shown; populations and endpoints differ. LoDoCo2 hazard ratio 0.69, interval 0.57 to 0.83. CANTOS, canakinumab 150 mg, 0.85, 0.74 to 0.98. CIRT, final expanded endpoint, 0.96, 0.79 to 1.16. ZEUS 0.99, 0.88 to 1.11. CIRT and ZEUS cross the null value of one.">
               <g>
                 <line x1="253.4" y1="42" x2="253.4" y2="66" stroke="#2E2C29" stroke-width="1"/>
                 <text class="fp-nname" x="6" y="21" fill="#F2ECE0">LoDoCo2</text>
@@ -365,7 +373,7 @@ sup a{font-family:var(--label);font-size:.58em;padding:0 .14em;border:0;color:va
               <g>
                 <line x1="253.4" y1="112" x2="253.4" y2="136" stroke="#2E2C29" stroke-width="1"/>
                 <text class="fp-nname" x="6" y="91" fill="#F2ECE0">CANTOS</text>
-                <text class="fp-nsub" x="6" y="104" fill="#928D84">anti&#8211;IL-1&#946;</text>
+                <text class="fp-nsub" x="6" y="104" fill="#928D84">canakinumab 150 mg</text>
                 <text class="fp-nval" x="354" y="91" text-anchor="end" fill="#C9C5BB">0.85 &#183; 0.74&#8211;0.98</text>
                 <line x1="132.8" y1="124" x2="245.3" y2="124" stroke="#79B3AA" stroke-width="1"/>
                 <line x1="132.8" y1="118" x2="132.8" y2="130" stroke="#79B3AA" stroke-width="1"/>
@@ -400,8 +408,8 @@ sup a{font-family:var(--label);font-size:.58em;padding:0 .14em;border:0;color:va
             </svg>
           </div>
           <figcaption>
-            <b>Fig. 1. Hazard ratio for major adverse cardiovascular events</b>
-            Two trials reduced events and two did not.<sup><a href="#s1">1</a>,<a href="#s3">3</a>,<a href="#s4">4</a>,<a href="#s5">5</a></sup> ZEUS is the most informative: it enrolled patients selected for inflammation and fully engaged its target, and still showed no effect.<sup><a href="#s1">1</a></sup>
+            <b>Fig. 1. Selected cardiovascular trials: HR and 95% CI</b>
+            Each estimate describes that trial's primary composite endpoint. CANTOS shows the 150 mg dose; CIRT shows its final expanded endpoint.<sup><a href="#s1">1</a>,<a href="#s3">3</a>,<a href="#s4">4</a>,<a href="#s5">5</a></sup> These are different populations and endpoints, not head-to-head comparisons. Further trials, including the null CLEAR colchicine result, are discussed in <a href="why-now.html">the full case</a>.
           </figcaption>
         </figure>
       </div>
@@ -422,35 +430,35 @@ sup a{font-family:var(--label);font-size:.58em;padding:0 .14em;border:0;color:va
         <div class="plates rv">
           <article class="night one">
             <div class="roman">I</div>
-            <p class="label">Thu 1 April</p>
+            <p class="label">Thu 1 April 2027 · Planned</p>
             <h3>Inflammaging</h3>
             <p class="ask">Which inflammatory pathways are causal, and in which patients?</p>
             <ul>
-              <li>Inflammasome and NLRP3</li>
+              <li>Inflammasome pathways</li>
               <li>Clearance checkpoints</li>
               <li>Organ crosstalk</li>
               <li>Mitochondrial dysfunction</li>
             </ul>
-            <p class="label state">Confirmed</p>
+            <p class="label state">Date subject to change</p>
           </article>
           <article class="night two">
             <div class="roman">II</div>
-            <p class="label">Thu 15 April</p>
+            <p class="label">Thu 8 April 2027 · Planned</p>
             <h3>Rejuvenating the Immune System</h3>
-            <p class="ask">Can we rebuild immune output and repertoire instead of only suppressing inflammation?</p>
+            <p class="ask">Can we restore immune production, diversity and function while preserving tolerance?</p>
             <ul>
               <li>mRNA trophic factors</li>
-              <li>Thymic rejuvenation</li>
+              <li>Thymic regeneration</li>
               <li>Partial reprogramming</li>
               <li>Clonal hematopoiesis</li>
             </ul>
-            <p class="label state">Confirmed</p>
+            <p class="label state">Date subject to change</p>
           </article>
           <article class="night three">
             <div class="roman">III</div>
-            <p class="label">Date TBD</p>
+            <p class="label">Thu 15 April 2027 · Proposed</p>
             <h3>Tool Building</h3>
-            <p class="ask">What evidence would convince a regulator or a skeptical trialist?</p>
+            <p class="ask">Which measurements can connect cell-state changes to meaningful human benefit?</p>
             <ul>
               <li>Biomarkers and CHIP</li>
               <li>Single-cell and spatial</li>
@@ -473,7 +481,7 @@ sup a{font-family:var(--label);font-size:.58em;padding:0 .14em;border:0;color:va
       <div>
         <div class="measure rv">
           <h2 class="sec-title">Five questions,<br>asked every night.</h2>
-          <p class="lead dim sec-intro">The same five questions structure every night. They are also the application questions, the table prompts at dinner and the outline of the written playbook we will publish afterward.</p>
+          <p class="lead dim sec-intro">Five questions connect the scientific program, table discussions and the written playbook we will publish afterward. The aim is to identify actionable next steps and the evidence still missing.</p>
         </div>
         <div class="tbl-scroll rv">
           <table class="matrix">
@@ -487,34 +495,34 @@ sup a{font-family:var(--label);font-size:.58em;padding:0 .14em;border:0;color:va
             </thead>
             <tbody>
               <tr>
-                <th scope="row"><span class="label">01</span><span class="q">Modality</span></th>
-                <td data-night="I &#183; Inflammaging">Cytokine blockade, inflammasome, or clearance?</td>
-                <td data-night="II &#183; Rejuvenation">What can be given safely and repeatedly to an 80-year-old?</td>
-                <td data-night="III &#183; Tools">What does a tool need to measure to settle that choice?</td>
+                <th scope="row"><span class="label">01</span><span class="q">Intervention</span></th>
+                <td data-night="I &#183; Inflammaging">Which immune pathway should we target, and why?</td>
+                <td data-night="II &#183; Rejuvenation">How can function be restored without compromising safety?</td>
+                <td data-night="III &#183; Tools">Which measurements distinguish the effects of candidate interventions?</td>
               </tr>
               <tr>
-                <th scope="row"><span class="label">02</span><span class="q">Stratification</span></th>
-                <td data-night="I &#183; Inflammaging">ZEUS selected patients on hsCRP and still failed.<sup><a href="#s1">1</a></sup> Was the marker wrong, or the target?</td>
-                <td data-night="II &#183; Rejuvenation">Who has enough reserve left to rebuild?</td>
-                <td data-night="III &#183; Tools">Which stratifiers are registrational today?</td>
+                <th scope="row"><span class="label">02</span><span class="q">Patient selection</span></th>
+                <td data-night="I &#183; Inflammaging">Which patients and disease stages are most likely to benefit?</td>
+                <td data-night="II &#183; Rejuvenation">Who has a reversible deficit, and how can we identify it?</td>
+                <td data-night="III &#183; Tools">Which markers predict risk, and which predict treatment response?</td>
               </tr>
               <tr>
-                <th scope="row"><span class="label">03</span><span class="q">Endpoints</span></th>
-                <td data-night="I &#183; Inflammaging">Outcome trials need about 6,000 patients.<sup><a href="#s1">1</a></sup> What would a regulator accept instead?</td>
-                <td data-night="II &#183; Rejuvenation">Are TRECs, repertoire and vaccine response endpoints, or only measurements?</td>
-                <td data-night="III &#183; Tools">When does a signal become a surrogate?</td>
+                <th scope="row"><span class="label">03</span><span class="q">Clinical endpoints</span></th>
+                <td data-night="I &#183; Inflammaging">Which outcomes would establish benefit, and over what follow-up?</td>
+                <td data-night="II &#183; Rejuvenation">How should immune changes be linked to infections, vaccine protection or other patient outcomes?</td>
+                <td data-night="III &#183; Tools">When is a biomarker supported as a surrogate for a specific clinical outcome?</td>
               </tr>
               <tr>
                 <th scope="row"><span class="label">04</span><span class="q">Biomarkers</span></th>
-                <td data-night="I &#183; Inflammaging">Which markers are still decision-grade after ZEUS?</td>
-                <td data-night="II &#183; Rejuvenation">Which markers track the intervention rather than the disease?</td>
-                <td data-night="III &#183; Tools">What would it take to qualify a clock?</td>
+                <td data-night="I &#183; Inflammaging">How do we distinguish risk prediction from target engagement?</td>
+                <td data-night="II &#183; Rejuvenation">Which changes reflect durable restoration of immune function?</td>
+                <td data-night="III &#183; Tools">How reproducible and interpretable are clocks and immune-state scores?</td>
               </tr>
               <tr>
                 <th scope="row"><span class="label">05</span><span class="q">Trial design</span></th>
-                <td data-night="I &#183; Inflammaging">Is a single agent enough, or are combinations needed?</td>
-                <td data-night="II &#183; Rejuvenation">Which first indication best de-risks a platform?</td>
-                <td data-night="III &#183; Tools">What is the smallest trial a partner would fund?</td>
+                <td data-night="I &#183; Inflammaging">How should dose, treatment timing and patient selection be tested?</td>
+                <td data-night="II &#183; Rejuvenation">Which first indication can establish a platform's benefit and safety?</td>
+                <td data-night="III &#183; Tools">What trial is feasible and sufficiently informative for the decision at hand?</td>
               </tr>
             </tbody>
           </table>
@@ -532,7 +540,7 @@ sup a{font-family:var(--label);font-size:.58em;padding:0 .14em;border:0;color:va
       <div>
         <div class="measure rv">
           <h2 class="sec-title">How each<br>evening runs.</h2>
-          <p class="lead dim sec-intro">About 100 people in one room. Talks are recorded and published. Dinner and everything after it are under the Chatham House rule.</p>
+          <p class="lead dim sec-intro">About 100 people in one room. Talks will be recorded and published. Dinner discussions will follow the Chatham House Rule: information may be used, but participants and their affiliations may not be identified.</p>
         </div>
         <div class="ros rv">
           <div class="ros-row"><span class="label">5:30 PM</span><div><strong>Doors and mixer</strong><span>Light food and non-alcoholic drinks.</span></div></div>
@@ -541,7 +549,7 @@ sup a{font-family:var(--label);font-size:.58em;padding:0 .14em;border:0;color:va
           <div class="ros-row"><span class="label">7:35 PM</span><div><strong>Panel</strong><span>50 minutes on the five questions.</span></div></div>
           <div class="ros-row"><span class="label">8:25 PM</span><div><strong>Closing synthesis</strong><span>Where the room agreed, and what remains open.</span></div></div>
           <div class="ros-row mark"><span class="label">8:35 PM</span><div><strong>Seated dinner</strong><span>Each table takes one question, with a note-taker.</span></div></div>
-          <div class="ros-row"><span class="label">9:35 PM</span><div><strong>Open mixing</strong><span>The evening ends at 9:45 PM.</span></div></div>
+          <div class="ros-row"><span class="label">9:35 PM</span><div><strong>Open mixing</strong><span>The evening ends at 9:45 PM. All times Eastern.</span></div></div>
         </div>
       </div>
     </div>
@@ -556,16 +564,17 @@ sup a{font-family:var(--label);font-size:.58em;padding:0 .14em;border:0;color:va
       <div>
         <div class="measure rv">
           <h2 class="sec-title">By application.</h2>
-          <p class="lead dim sec-intro">The application asks which of the five questions you most want answered, and for your own answer in two sentences.</p>
+          <p class="lead dim sec-intro">Applications will open on Luma. We welcome scientists, clinicians, platform builders and people translating immune biology into therapies. Registration details will be posted here.</p>
         </div>
         <dl class="facts rv">
-          <div class="fact"><dt class="label">Where</dt><dd>Cambridge, MA<em>Venue being confirmed.</em></dd></div>
+          <div class="fact"><dt class="label">Where</dt><dd>Boston area<em>Venue to be announced.</em></dd></div>
           <div class="fact"><dt class="label">Who</dt><dd>About 100 a night<em>Mostly scientists, with biotech, pharma and investors.</em></dd></div>
           <div class="fact"><dt class="label">Cost</dt><dd>Free<em>Dinner included, supported by our partners.</em></dd></div>
-          <div class="fact"><dt class="label">Record</dt><dd>Talks only<em>Dinner is under the Chatham House rule.</em></dd></div>
+          <div class="fact"><dt class="label">Record</dt><dd>Talks only<em>Dinner is under the Chatham House Rule.</em></dd></div>
         </dl>
         <div class="acts rv" style="margin-top:2.2rem">
-          <a class="btn" href="#">Applications open December 2026</a>
+          <a class="btn" href="mailto:info@aging-initiative.org?subject=Immune%20Aging%20Series%202027%20attendance">Ask about attending</a>
+          <span class="label">Luma application link forthcoming</span>
           <a class="btn quiet" href="why-now.html">Read the case</a>
         </div>
       </div>
@@ -581,17 +590,19 @@ sup a{font-family:var(--label);font-size:.58em;padding:0 .14em;border:0;color:va
       <div>
         <div class="measure rv">
           <h2 class="sec-title">Partners and<br>sponsorship.</h2>
+          <p class="dim">Support a focused conversation between mechanistic biology, therapeutic development and clinical translation. Contact us about financial support, venue, catering or AV.</p>
         </div>
         <div class="marks rv">
-          <span class="mark">Aoki Foundation</span>
           <span class="mark">TIME Initiative</span>
+          <span class="mark">Aoki Foundation</span>
         </div>
         <div class="tiers rv">
-          <div class="tier"><p class="label gold">Series Partner</p><h3>Support the full series</h3><p>Acknowledged at both nights, on this site, in the program and on the closing slide. Four guest seats per night and an early copy of the written playbook.</p></div>
-          <div class="tier"><p class="label gold">Night Partner</p><h3>Support one night</h3><p>Acknowledged as the partner for one night, on this site and in that night's program. Three guest seats that evening.</p></div>
-          <div class="tier"><p class="label gold">Supporting Partner</p><h3>Contribute to the series</h3><p>Listed on this site and in both programs, with two guest seats per night.</p></div>
+          <div class="tier"><p class="label gold">Series Partner</p><h3>Support the full series</h3><p>Support the core evenings through acknowledgement on this site, in the program and on the closing slide. Contact us to discuss guest places and participation.</p></div>
+          <div class="tier"><p class="label gold">Night Partner</p><h3>Support one night</h3><p>Support a specific evening, with acknowledgement on this site and in that night's program. Contact us to discuss the theme and participation.</p></div>
+          <div class="tier"><p class="label gold">Supporting Partner</p><h3>Contribute to the series</h3><p>Help make the series accessible through free admission and dinner, with acknowledgement on this site and in the event programs.</p></div>
           <div class="tier"><p class="label gold">In kind</p><h3>Catering, venue or AV</h3><p>For an event of this size, food, space or AV support can matter as much as funding. In-kind partners are acknowledged in the same way as Night Partners.</p></div>
         </div>
+        <div class="acts rv" style="margin-top:2rem"><a class="btn" href="mailto:info@aging-initiative.org?subject=Immune%20Aging%20Series%202027%20partnership">Discuss a partnership</a></div>
       </div>
     </div>
   </div>
@@ -605,13 +616,13 @@ sup a{font-family:var(--label);font-size:.58em;padding:0 .14em;border:0;color:va
       <div>
         <div class="srcs">
           <ol>
-            <li id="s1">Novo Nordisk. <a href="https://www.globenewswire.com/news-release/2026/07/31/3336733/0/en/novo-nordisk-provides-update-on-the-zeus-phase-3-trial-in-people-with-ascvd-ckd-and-inflammation.html">Update on the ZEUS phase 3 trial in people with ASCVD, CKD and inflammation</a>, July 31, 2026. Ridker PM, <em>et al.</em> Rationale, design, and baseline characteristics of the ziltivekimab cardiovascular outcomes trial. <em>JAMA Cardiol</em> 2026;11:89–97. <a href="https://doi.org/10.1001/jamacardio.2025.4491">doi:10.1001/jamacardio.2025.4491</a></li>
-            <li id="s2">Fierce Biotech. <a href="https://www.fiercebiotech.com/biotech/novos-blockbuster-hopes-ckd-program-dwindle-after-more-phase-3-trials-scrapped">Novo's blockbuster hopes for CKD program dwindle after more phase 3 trials scrapped</a>, September 7, 2026. ARTEMIS: <a href="https://clinicaltrials.gov/study/NCT06118281">NCT06118281</a>.</li>
+            <li id="s1">Ridker PM, <em>et al.</em> Interleukin-6 inhibition with ziltivekimab for atherosclerotic disease (ZEUS). <em>N Engl J Med</em>. Published November 7, 2026. <a href="https://doi.org/10.1056/NEJMoa2612126">doi:10.1056/NEJMoa2612126</a></li>
+            <li id="s2">Novo Nordisk. <a href="https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm">Q3 2026 financial report: HERMES, ATHENA and ARTEMIS updates</a>, November 4, 2026. ARTEMIS: <a href="https://clinicaltrials.gov/study/NCT06118281">NCT06118281</a>.</li>
             <li id="s3">Ridker PM, <em>et al.</em> Antiinflammatory therapy with canakinumab for atherosclerotic disease (CANTOS). <em>N Engl J Med</em> 2017;377:1119–31. <a href="https://doi.org/10.1056/NEJMoa1707914">doi:10.1056/NEJMoa1707914</a></li>
             <li id="s4">Nidorf SM, <em>et al.</em> Colchicine in patients with chronic coronary disease (LoDoCo2). <em>N Engl J Med</em> 2020;383:1838–47. <a href="https://doi.org/10.1056/NEJMoa2021372">doi:10.1056/NEJMoa2021372</a></li>
             <li id="s5">Ridker PM, <em>et al.</em> Low-dose methotrexate for the prevention of atherosclerotic events (CIRT). <em>N Engl J Med</em> 2019;380:752–62. <a href="https://doi.org/10.1056/NEJMoa1809798">doi:10.1056/NEJMoa1809798</a></li>
           </ol>
-          <p>The full case, with references, is on the <a href="why-now.html">why-now page</a>.</p>
+          <p>Scientific content reviewed <time datetime="2026-11-29">November 29, 2026</time>. The <a href="why-now.html">full case</a> covers safety, pending trials and the limits of current evidence.</p>
         </div>
       </div>
     </div>
@@ -623,15 +634,15 @@ sup a{font-family:var(--label);font-size:.58em;padding:0 .14em;border:0;color:va
     <div class="foot">
       <div>
         <p class="label gold">Immune Aging Series</p>
-        <p class="dim" style="max-width:34ch;margin-top:.7rem;font-size:.9rem">Bringing together academia, biotech, pharma and investors to discuss immune aging as an upstream driver of age-related disease.</p>
+        <p class="dim" style="max-width:34ch;margin-top:.7rem;font-size:.9rem">Bringing together academia, biotech, pharma and investors to test how targeting immune aging could preserve function and improve health.</p>
         <p class="dim" style="font-size:.9rem">A project by members of the <a href="https://aging-initiative.org/">Aging Initiative</a>.</p>
       </div>
       <div><p class="label">Co-directors</p><ul><li>Eshan Mehra</li><li>Albert Nitu</li></ul></div>
-      <div><p class="label">Dates</p><ul><li class="num">Thu 1 April 2027</li><li class="num">Thu 8 April 2027</li><li class="num">Third night: date TBD</li></ul></div>
+      <div><p class="label">Dates</p><ul><li class="num">Night I · Thu 1 April 2027</li><li class="num">Night II · Thu 8 April 2027</li><li class="num">Night III · Thu 15 April 2027*</li><li>Dates provisional. *Subject to funding.</li></ul></div>
     </div>
     <div class="colophon">
-      <span class="label">Cambridge, Massachusetts</span>
-      <span class="label">Talks recorded · dinner under the Chatham House rule</span>
+      <span class="label">Boston area · Venue forthcoming</span>
+      <span class="label">Talks recorded · dinner under the Chatham House Rule</span>
     </div>
   </div>
 </footer>
@@ -647,18 +658,18 @@ sup a{font-family:var(--label);font-size:.58em;padding:0 .14em;border:0;color:va
   /* ────────────────────────────────────────────────────────────
      The plate.
      Layer 1: a flow field of hairline strokes, drawn once to an
-     offscreen buffer and drifted — tissue, trafficking, grain.
-     Layer 2: clonal architecture. Each ring is a T-cell clone,
-     radius by clonal frequency. Most are hairline outlines; the
-     few filled ones have expanded. Diversity collapsing into a
-     handful of large clones is what immune aging looks like.
+     offscreen buffer and drifted: tissue, trafficking, grain.
+     Layer 2: clonal architecture. The rings evoke T-cell clones;
+     this is a conceptual illustration, not measured clonal frequencies. Most are hairline outlines; the
+     few filled ones have expanded. Clonal expansion is one aspect of immune aging;
+     the illustration is not a complete model of the process.
      Everything is stroked. No glow, no blur, no gradient.
      ──────────────────────────────────────────────────────────── */
   var cv = document.getElementById("plate");
   if (cv && cv.getContext) {
     var ctx = cv.getContext("2d"), W = 0, H = 0, dpr = 1, clones = [], grain = null, raf = 0, t0 = 0;
 
-    /* small deterministic value noise — no library */
+    /* small deterministic value noise, no library */
     function hash(x, y){
       var n = Math.sin(x * 127.1 + y * 311.7) * 43758.5453;
       return n - Math.floor(n);
@@ -798,7 +809,7 @@ sup a{font-family:var(--label);font-size:.58em;padding:0 .14em;border:0;color:va
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 
-  /* reveal — enhancement only; the page is complete without it */
+  /* reveal : enhancement only; the page is complete without it */
   if ("IntersectionObserver" in window){
     document.documentElement.classList.add("rv-on");
     var io = new IntersectionObserver(function(es){
@@ -816,3 +827,4 @@ sup a{font-family:var(--label);font-size:.58em;padding:0 .14em;border:0;color:va
 </script>
 </body>
 </html>
+
