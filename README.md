@@ -1,6 +1,6 @@
 # Immune Aging Series 2027
 
-Two static pages for evening dinner symposia on immune aging, inflammation and immune restoration. No build step or dependencies.
+Static website for two dinner symposia on immune aging, inflammation and immune restoration. No build step or dependencies.
 
 ## Proposed dates and confirmed arrangements
 
@@ -8,7 +8,8 @@ Two static pages for evening dinner symposia on immune aging, inflammation and i
 |---|---|---|
 | Night I | Inflammaging | Thursday, April 1, 2027 |
 | Night II | Rejuvenating the Immune System | Thursday, April 8, 2027 |
-| Night III | Tool Building | Thursday, April 15, 2027; contingent on funding |
+
+Tool building and measurement run through both evenings, including single-cell and spatial methods, biomarkers, functional assays, patient selection and trial design.
 
 All dates may change. The venue is not confirmed. The site uses "Boston area" until the venue is fixed.
 
@@ -40,7 +41,7 @@ Scientific content was reviewed on November 29, 2026 against primary trial publi
 - Distinguished risk prediction, target engagement and surrogate-endpoint validation.
 - Removed unsupported fixed trial-size claims, forced marker-versus-target choices and speculative explanations presented as conclusions.
 - Removed financing and valuation anecdotes that did not establish scientific validity.
-- Harmonized the three proposed dates across both pages and labeled the optional third evening.
+- Announced two proposed dates across both pages, with tool building and measurement integrated into both evenings.
 - Fixed inherited mobile table minimum-width and grid sizing issues on both pages.
 - Removed unsupported fixed sponsorship seat allocations; partnership details can be discussed with organizers.
 - Added functioning attendance and partnership contact links.
