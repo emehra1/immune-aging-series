@@ -1,0 +1,16 @@
+.site-header{position:relative;z-index:10;background:#000;border-bottom:1px solid #2E2C29}
+.site-header .site-nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:72px;max-width:1180px;margin:0 auto;padding:.6rem clamp(1.25rem,4.5vw,3.25rem)}
+.site-header .site-brand{font-family:"Libre Franklin",Arial,sans-serif;font-size:1rem;font-weight:700;letter-spacing:-.025em;color:#F2ECE0;border:0;white-space:nowrap}
+.site-brand i{font-style:normal;font-weight:300;color:#E0AC4C}
+.site-links{display:flex;flex-wrap:wrap;gap:.2rem 1.6rem;list-style:none;margin:0;padding:0}
+.site-links a{display:block;padding:.7rem 0;font-family:"IBM Plex Mono",monospace;font-size:.67rem;letter-spacing:.08em;text-transform:uppercase;color:#C9C5BB;border-bottom:1px solid transparent}
+.site-links a:hover,.site-links a[aria-current="page"]{color:#E0AC4C;border-bottom-color:#E0AC4C}
+.site-header a:focus-visible{outline:2px solid #E0AC4C;outline-offset:5px}
+.skip-link{position:fixed;top:.75rem;left:1rem;z-index:100;padding:.65rem 1rem;background:#F2ECE0;color:#000;transform:translateY(-200%)}
+.skip-link:focus{transform:none}
+@media(max-width:600px){
+  .site-header .site-nav{align-items:flex-start;flex-direction:column;gap:0;padding-top:1rem;padding-bottom:.3rem}
+  .site-header .site-brand{font-size:.95rem}
+  .site-links{gap:1.4rem}
+  .site-links a{font-size:.65rem}
+}

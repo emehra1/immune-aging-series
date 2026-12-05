@@ -110,15 +110,22 @@ sup a{font-family:var(--label);font-size:.58em;padding:0 .14em;border:0}
 
 footer{padding:2.6rem 0 4rem;border-top:1px solid var(--rule)}
 </style>
+<link rel="stylesheet" href="assets/site-nav.css">
 </head>
 <body>
 
-<header class="top">
-  <div class="sheet top-in">
-    <a class="brand" href="index.html">Immune <i>Aging</i> Series</a>
-    <a class="back label" href="index.html">← The series</a>
-  </div>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <nav class="site-nav" aria-label="Main navigation">
+    <a class="site-brand" href="index.html">Immune <i>Aging</i> Series</a>
+    <ul class="site-links">
+        <li><a href="index.html">The series</a></li>
+        <li><a href="speakers.html">Speakers</a></li>
+        <li><a href="why-now.html" aria-current="page">Why now</a></li>
+    </ul>
+  </nav>
 </header>
+<main id="main-content">
 
 <div class="hero">
   <div class="sheet">
@@ -242,6 +249,7 @@ footer{padding:2.6rem 0 4rem;border-top:1px solid var(--rule)}
 
 </article>
 
+</main>
 <footer>
   <div class="sheet"><div class="row">
     <p class="label rail-label">Colophon</p>

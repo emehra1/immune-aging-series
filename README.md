@@ -15,7 +15,7 @@ All dates may change. The venue is not confirmed. The site uses "Boston area" un
 
 Approximately 100 attendees per evening. Admission and dinner are free. The existing detailed evening schedule is retained. Talks are to be recorded and published; dinner discussions follow the Chatham House Rule, as directed by the organizers. These arrangements may be revised.
 
-Speakers have not yet been invited or confirmed; the site does not list prospective speakers. Confirmed sponsors are TIME Initiative and Aoki Foundation.
+Confirmed speakers: Night I, Paul Ridker, Kristen Fortney and Vishwa Deep Dixit; Night II, Debattama Sen and David Scadden. The Speakers page includes all five headshots and biographies. Confirmed sponsors are TIME Initiative and Aoki Foundation.
 
 The application will be hosted on Luma; its URL is not yet available. The site explains this and links to info@aging-initiative.org for attendance and partnership inquiries instead of providing an inactive application button.
 
@@ -23,6 +23,9 @@ The application will be hosted on Luma; its URL is not yet available. The site e
 
 - index.html: landing page, trial figure, program, discussion questions, schedule, attendance and partners.
 - why-now.html: scientific rationale and 16 numbered source entries.
+- speakers.html: confirmed speakers grouped by night, with hover, keyboard and tap access to biographies.
+- assets/: shared navigation styles, speaker styles and interaction, and locally hosted headshots.
+- SPEAKER-SOURCES.md: biography and image provenance, including the supplied materials.
 - CNAME: existing custom domain, preserved unchanged.
 
 Scientific content was reviewed on November 29, 2026 against primary trial publications, study registrations, congress results and current sponsor reports. Scientific publications and sponsor forecasts are distinguished in the copy.
@@ -66,3 +69,11 @@ Replace the attendance contact link with the finalized Luma application URL when
 
 Publishing is not part of this update. CNAME remains immuneagingseries.org. For an existing GitHub Pages deployment, replace index.html and why-now.html at the repository root, retaining CNAME.
 
+
+## Speaker updates (December 4, 2026)
+
+Sen, Fortney and Dixit biographies and portraits were supplied for the series. Only whitespace and punctuation were normalized; line-wrap backslashes were removed. Ridker and Scadden biographies were summarized from official institutional profiles, linked on the page. See SPEAKER-SOURCES.md for provenance.
+
+On desktop with a mouse, hover or focus a portrait to reveal its biography; click to keep it open. Close with the close button, Escape or an outside click. Long biographies scroll inside the panel. On touch screens and smaller displays, tap a portrait to expand its full biography below the card. Native details disclosures preserve click, tap and keyboard access when JavaScript is unavailable.
+
+To update a speaker, edit that speaker’s article in speakers.html and replace the corresponding image in assets/speakers/. No build step is required. Publish the new speakers.html page and the assets directory alongside both existing pages.

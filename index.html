@@ -256,15 +256,28 @@ sup a{font-family:var(--label);font-size:.58em;padding:0 .14em;border:0;color:va
 .srcs a{overflow-wrap:anywhere}
 .sponsor-logo{display:block;max-width:220px;max-height:64px;width:auto;height:auto;object-fit:contain}
 </style>
+<link rel="stylesheet" href="assets/site-nav.css">
 </head>
 <body>
+
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <nav class="site-nav" aria-label="Main navigation">
+    <a class="site-brand" href="index.html">Immune <i>Aging</i> Series</a>
+    <ul class="site-links">
+        <li><a href="index.html" aria-current="page">The series</a></li>
+        <li><a href="speakers.html">Speakers</a></li>
+        <li><a href="why-now.html">Why now</a></li>
+    </ul>
+  </nav>
+</header>
 
 <div class="backdrop" id="backdrop" aria-hidden="true">
   <canvas id="plate"></canvas>
   <div class="platemark"></div>
 </div>
 
-<main>
+<main id="main-content">
 
 <!-- ─────────────────────────── HERO ─────────────────────────── -->
 <header class="hero">
@@ -277,7 +290,6 @@ sup a{font-family:var(--label);font-size:.58em;padding:0 .14em;border:0;color:va
           <span class="label">Thu 1 Apr</span>
           <span class="label">Thu 8 Apr</span>
           <span class="label">2027</span>
-          <span class="label">Dates provisional</span>
           <span class="label gold">About 100 seats</span>
         </div>
         <p class="claim">How can we preserve immune function with age and <b>treat age-associated decline?</b></p>
@@ -285,6 +297,7 @@ sup a{font-family:var(--label);font-size:.58em;padding:0 .14em;border:0;color:va
         <p class="label" style="margin-bottom:1.5rem">April 2027 · Free admission</p>
         <div class="acts">
           <a class="btn" href="#attend">Attendance details</a>
+          <a class="btn quiet" href="speakers.html">Meet the speakers</a>
           <a class="btn quiet" href="why-now.html">Read the case</a>
         </div>
       </div>
@@ -614,7 +627,7 @@ sup a{font-family:var(--label);font-size:.58em;padding:0 .14em;border:0;color:va
         <p class="dim" style="font-size:.9rem">A project by members of the <a href="https://aging-initiative.org/">Aging Initiative</a>.</p>
       </div>
       <div><p class="label">Co-directors</p><ul><li>Eshan Mehra</li><li>Albert Nitu</li></ul></div>
-      <div><p class="label">Dates</p><ul><li class="num">Night I · Thu 1 April 2027</li><li class="num">Night II · Thu 8 April 2027</li><li>Dates provisional.</li></ul></div>
+      <div><p class="label">Dates</p><ul><li class="num">Night I · Thu 1 April 2027</li><li class="num">Night II · Thu 8 April 2027</li></ul></div>
     </div>
     <div class="colophon">
       <span class="label">Boston area · Venue forthcoming</span>
