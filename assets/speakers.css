@@ -31,6 +31,15 @@ h2{font-size:clamp(1.6rem,3.2vw,2.3rem);line-height:1.15}
 .speaker-disclosure summary{display:block;cursor:pointer;list-style:none}
 .speaker-disclosure summary::-webkit-details-marker{display:none}
 .speaker-photo{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;background:#1A1917}
+.fortney-portrait {
+  display: block;
+  overflow: hidden;
+}
+.fortney-portrait img {
+  object-position: center top;
+  transform: scale(1.3);
+  transform-origin: 50% 0;
+}
 .speaker-photo.sen{object-position:50% 40%}
 .speaker-photo.scadden{object-position:50% 25%}
 .speaker-meta{display:block;padding:1.2rem 1.2rem 1rem;border-top:1px solid var(--rule)}
@@ -45,9 +54,6 @@ details[open] .bio-cue .less{display:inline}
 .bio-top h3{font-size:1.15rem;line-height:1.3;color:var(--bone)}
 .close-bio{display:none;flex-shrink:0;align-items:center;justify-content:center;width:44px;height:44px;margin:-.5rem -.5rem 0 0;padding:0;border:1px solid var(--rule);color:var(--gold);background:var(--plate);font-size:1.5rem;line-height:1;cursor:pointer}
 .close-bio:hover{border-color:var(--gold)}
-.bio-source,.photo-credit{font-size:.72rem;color:var(--bone-3)}
-.photo-credit{margin:.7rem 0 0;font-size:.65rem}
-.bio-source{padding-top:1rem;border-top:1px solid var(--rule);margin-bottom:0}
 .interaction-note{font-size:.8rem;color:var(--bone-3);margin-top:2.5rem}
 .speakers-footer{border-top:1px solid var(--rule);padding:2.4rem 0 3rem}
 .speakers-footer .sheet{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
@@ -60,8 +66,15 @@ details[open] .bio-cue .less{display:inline}
 @media(min-width:760px) and (max-width:1000px){.speakers-grid{gap:1.2rem}.speaker-meta{padding:1rem}.speaker-name{font-size:1rem}}
 @media(max-width:759px){
   .speakers-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 1.25rem}
-  .night-heading{display:block}
-  .night-date{margin:.8rem 0 0}
+  .speakers-hero { padding: 1.5rem 0 1.25rem; }
+  .speakers-hero .label { margin-bottom: .5rem; }
+  .speakers-hero h1 { font-size: clamp(1.95rem, 8.2vw, 2.8rem); }
+  .night-links { margin-top: .6rem; row-gap: 0; }
+  .interaction-note { margin: .6rem 0 0; }
+  .speaker-night { padding-top: 1.4rem; }
+  .night-heading { display: block; margin-bottom: 1rem; }
+  .night-heading .label { margin-bottom: .25rem; }
+  .night-date { margin: .35rem 0 0; }
   .night-date span{display:inline;text-align:left}
   .speaker-bio{font-size:.92rem}
 }
@@ -86,5 +99,5 @@ details[open] .bio-cue .less{display:inline}
   .speaker-meta{border:0}
   .speakers-enhanced .speaker-bio{display:block;position:static;overflow:visible;background:#fff;color:#000;border:0}
   .bio-top h3{color:#000}
-  .speaker-affiliation,.speaker-bio,.photo-credit,.bio-source{color:#333}
+  .speaker-affiliation,.speaker-bio{color:#333}
 }

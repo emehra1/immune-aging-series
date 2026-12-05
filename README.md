@@ -72,7 +72,7 @@ Publishing is not part of this update. CNAME remains immuneagingseries.org. For 
 
 ## Speaker updates (December 4, 2026)
 
-Sen, Fortney and Dixit biographies and portraits were supplied for the series. Only whitespace and punctuation were normalized; line-wrap backslashes were removed. Ridker and Scadden biographies were summarized from official institutional profiles, linked on the page. See SPEAKER-SOURCES.md for provenance.
+Sen, Fortney and Dixit biographies and portraits were supplied for the series. Only whitespace and punctuation were normalized; line-wrap backslashes were removed. Ridker and Scadden biographies were summarized from official institutional profiles. See SPEAKER-SOURCES.md for provenance.
 
 On desktop with a mouse, hover or focus a portrait to reveal its biography; click to keep it open. Close with the close button, Escape or an outside click. Long biographies scroll inside the panel. On touch screens and smaller displays, tap a portrait to expand its full biography below the card. Native details disclosures preserve click, tap and keyboard access when JavaScript is unavailable.
 
