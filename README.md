@@ -15,7 +15,7 @@ All dates may change. The venue is not confirmed. The site uses "Boston area" un
 
 Approximately 100 attendees per evening. Admission and dinner are free. The existing detailed evening schedule is retained. Talks are to be recorded and published; dinner discussions follow the Chatham House Rule, as directed by the organizers. These arrangements may be revised.
 
-Confirmed speakers: Night I, Paul Ridker, Kristen Fortney and Vishwa Deep Dixit; Night II, Debattama Sen and David Scadden. The Speakers page includes all five headshots and biographies. Confirmed sponsors are TIME Initiative and Aoki Foundation.
+Night I speakers are Paul Ridker (keynote), Kristen Fortney and Vishwa Deep Dixit. Night II speakers are Joe Arron (keynote), David Scadden and Debattama Sen. The Speakers page includes all six headshots and biographies. Confirmed sponsors are TIME Initiative and Aoki Foundation.
 
 The application will be hosted on Luma; its URL is not yet available. The site explains this and links to info@aging-initiative.org for attendance and partnership inquiries instead of providing an inactive application button.
 

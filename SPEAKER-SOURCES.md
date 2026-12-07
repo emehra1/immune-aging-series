@@ -18,16 +18,21 @@ Supplied biography wording is retained, with spacing, line wrapping and punctuat
 - Portrait: [Harvard Health Publishing author profile](https://www.health.harvard.edu/authors/paul-m-ridker-md).
 - [Portrait asset](https://d2icykjy7h7x7e.cloudfront.net/authors/lVEXnjtZWIR062meNxbvvBBjflkyZeXU13Q6Ucqw.jpg), stored as `assets/speakers/paul-ridker.jpg`.
 
+### Joe Arron
+
+- Biography, current role and headshot from the [Calico leadership profile](https://www.calicolabs.com/people/joe-arron-m-d-ph-d/), checked December 7, 2026.
+- [Portrait asset](https://www.calicolabs.com/wp-content/uploads/2026/05/JA_calico1-2-1363x2000.jpg), stored as `assets/speakers/joe-arron.jpg`.
+
 ### David Scadden
 
 - Biography and affiliation: [Harvard Stem Cell Institute profile](https://www.hsci.harvard.edu/people/david-scadden-md). Summarized for the event biography.
 - Portrait: [Harvard Therapeutics Graduate Program faculty page](https://www.tgp.hms.harvard.edu/facultytgp).
 - [Portrait asset](https://static.wixstatic.com/media/3e0ab6_d045b1a197184c6f8dad3360fdda8dc5~mv2.jpg), stored as `assets/speakers/david-scadden.jpg`.
 
-Public portraits are credited to their institutional source. No photographer identity or reuse license is inferred from public availability. The organizers can replace these two portraits and bios with speaker-supplied versions when received.
+Public portraits are credited to their institutional source. No photographer identity or reuse license is inferred from public availability. The organizers can replace these portraits and bios with speaker-supplied versions when received.
 
 ## Assets and interaction
 
-All five portraits are hosted locally, with embedded orientation applied and size optimized for the web. CSS controls the displayed crop. The original supplied files are unchanged.
+All six portraits are hosted locally, with embedded orientation applied and size optimized for the web. CSS controls the displayed crop. The original supplied files are unchanged.
 
 The portrait cards use native `details` and `summary` elements. JavaScript enhances mouse hover and keyboard focus on larger screens, with click-to-pin, close, Escape and outside-click dismissal. Smaller screens expand bios in the page, and JavaScript-free pages retain native disclosures.
