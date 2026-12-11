@@ -18,6 +18,11 @@ Supplied biography wording is retained, with spacing, line wrapping and punctuat
 - Portrait: [Harvard Health Publishing author profile](https://www.health.harvard.edu/authors/paul-m-ridker-md).
 - [Portrait asset](https://d2icykjy7h7x7e.cloudfront.net/authors/lVEXnjtZWIR062meNxbvvBBjflkyZeXU13Q6Ucqw.jpg), stored as `assets/speakers/paul-ridker.jpg`.
 
+### Ruchira Glaser
+
+- Biography, current role and portrait from [Meet Novartis Management 2026](https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-speakers.pdf#page=12), November 19, 2026. The event biography summarizes the Novartis profile.
+- The portrait was extracted and cropped for `assets/speakers/ruchira-glaser.jpg`. The MD, MSCE credentials follow her [BIO International Convention 2026 profile](https://convention.bio.org/speakers/ruchira-glaser).
+
 ### Joe Arron
 
 - Biography, current role and headshot from the [Calico leadership profile](https://www.calicolabs.com/people/joe-arron-m-d-ph-d/), checked December 7, 2026.
@@ -33,6 +38,6 @@ Public portraits are credited to their institutional source. No photographer ide
 
 ## Assets and interaction
 
-All six portraits are hosted locally, with embedded orientation applied and size optimized for the web. CSS controls the displayed crop. The original supplied files are unchanged.
+All seven portraits are hosted locally, with embedded orientation applied and size optimized for the web. CSS controls the displayed crop. The original supplied files are unchanged.
 
 The portrait cards use native `details` and `summary` elements. JavaScript enhances mouse hover and keyboard focus on larger screens, with click-to-pin, close, Escape and outside-click dismissal. Smaller screens expand bios in the page, and JavaScript-free pages retain native disclosures.
